@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Web Development Gallery</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header>
+        <h1>Web Development Gallery</h1>
+        <div class="filters">
+          <button class="chip active" data-filter="all">All</button>
+          <button class="chip" data-filter="html">HTML</button>
+          <button class="chip" data-filter="css">CSS</button>
+          <button class="chip" data-filter="javascript">JavaScript</button>
+          <button class="chip" data-filter="react">React</button>
+          <button class="chip" data-filter="node">Node.js</button>
+          <button class="chip" data-filter="database">Database</button>
+        </div>
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="Search images..." />
+        </div>
+      </header>
+
+      <!-- Slider -->
+      <div class="slider">
+        <div class="slides" id="slides"></div>
+        <div class="slider-controls">
+          <button id="prevSlide">◀</button>
+          <button id="nextSlide">▶</button>
+        </div>
+      </div>
+
+      <!-- Gallery -->
+      <main>
+        <section class="grid" id="gallery"></section>
+      </main>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button
+        id="close"
+        style="
+          position: absolute;
+          top: 20px;
+          right: 20px;
+          background: #000;
+          color: #fff;
+          border: none;
+          padding: 8px 12px;
+          cursor: pointer;
+        "
+      >
+        ✕
+      </button>
+      <div class="lb-controls">
+        <button id="prev">◀</button>
+        <button id="next">▶</button>
+      </div>
+      <img id="lbImg" />
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
